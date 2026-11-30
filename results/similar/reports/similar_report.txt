@@ -5,17 +5,17 @@ Final: 450
 Statistics:
 dns_failed_or_over_limit: 72
 dns_hosts_queued: 350
-dns_ok: 4416
-dropped_per_family: 1017
+dns_ok: 4370
+dropped_per_family: 970
 dropped_per_ip: 1156
-dropped_per_pbk: 95
+dropped_per_pbk: 93
 final_count: 450
-final_country_distribution: {'AE': 1, 'AT': 5, 'BG': 2, 'BY': 1, 'BZ': 1, 'CH': 4, 'CZ': 3, 'DE': 95, 'EE': 9, 'ES': 7, 'FI': 14, 'FR': 16, 'GB': 20, 'HK': 6, 'HU': 1, 'ID': 2, 'IE': 1, 'IL': 4, 'IN': 1, 'IR': 2, 'IT': 2, 'JP': 8, 'KR': 1, 'KZ': 3, 'LT': 5, 'LV': 14, 'NL': 81, 'PL': 19, 'RO': 6, 'RS': 15, 'RU': 79, 'SE': 3, 'SG': 4, 'SI': 7, 'TR': 7, 'VN': 1}
+final_country_distribution: {'AE': 1, 'AT': 5, 'BG': 2, 'BY': 1, 'BZ': 1, 'CH': 4, 'CZ': 1, 'DE': 95, 'EE': 8, 'ES': 7, 'FI': 12, 'FR': 18, 'GB': 20, 'HK': 6, 'HU': 1, 'ID': 2, 'IE': 1, 'IL': 4, 'IN': 1, 'IR': 2, 'IT': 2, 'JP': 8, 'KR': 1, 'KZ': 3, 'LT': 5, 'LV': 14, 'NL': 83, 'PL': 18, 'RO': 6, 'RS': 15, 'RU': 81, 'SE': 3, 'SG': 4, 'SI': 7, 'TR': 7, 'VN': 1}
 final_unknown_geo: 0
 final_us_ca_plus_unknown_share: 0.0
 final_us_ca_share: 0.0
-matched_before_dns: 4488
-north_america_dropped_by_25pct_cap: 282
+matched_before_dns: 4442
+north_america_dropped_by_25pct_cap: 273
 north_america_quota_includes_unknown_geo: True
 pool_exactly_in_working: 139
 pool_lines: 87511
@@ -26,26 +26,26 @@ profile_pbk: [('QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI', 21), ('NaCZ-sS4poE
 profile_ports: [(443, 232), (8443, 23), (61374, 16), (25191, 6), (445, 4), (8445, 4), (25035, 2), (9096, 2), (25700, 2), (23444, 2)]
 profile_sni: [('www.windowsmsidownloads.com', 15), ('qq.utiltools.site', 11), ('passport.yandex.ru', 10), ('accounts.fastly.com', 10), ('yoy-api.bachidze.com', 9), ('cz.pythonmakemigreat.wiki', 8), ('www.windowssearchtools.com', 7), ('a8687er.se2.h1clayd.click', 6), ('4935e4t.de25.h1clayd.click', 6), ('pl-b1.golangwikito.cfd', 6), ('tickets.betust.net', 6), ('www.ubuntuupdates.com', 6), ('assets.study.golangwikito.cfd', 5), ('mbr.rkn-pediki.site', 5), ('prime.jarbook.net', 5)]
 profile_transports: [('tcp', 200), ('xhttp', 66), ('grpc', 26), ('ws', 22)]
-similar_after_dns: 4416
+similar_after_dns: 4370
 singbox_available: True
-singbox_ok: 373
-singbox_skipped_unsupported_transport: 495
-singbox_verified: 43
+singbox_ok: 347
+singbox_skipped_unsupported_transport: 499
+singbox_verified: 40
 skipped_after_tcp_limit: 0
 speed_probe_limit_per_core: 300
-tcp_batch: 4416
-tcp_failed: 1207
-tcp_ok: 3209
-tcp_recovered_on_retry: 3
-verified: 73
-verified_by_both: 35
+tcp_batch: 4370
+tcp_failed: 1220
+tcp_ok: 3150
+tcp_recovered_on_retry: 13
+verified: 71
+verified_by_both: 31
 working_lines: 452
 working_profile_counts: {'servers': 385, 'vless': 314, 'vless_reality': 267, 'vless_tls': 47, 'vmess': 71, 'working_hosts_resolved': 86, 'working_hosts_dns_total': 97}
 working_valid: 385
 xray_available: True
-xray_ok: 499
+xray_ok: 483
 xray_skipped_unsupported_transport: 50
-xray_verified: 65
+xray_verified: 62
 
 Top matches:
 369.4 [TCP only] 🇷🇺 Russia, St Petersburg — pbk=_Cb2FzFDVi9blwCb_5V0NZue6wt-(+96.0), sid=55328e423218ee9b(+24.0), uuid=62995b2a-8f82-41f8-ac80-dfdf(+61.9), host=se2.h1cloud.net(+64.0)
@@ -75,13 +75,13 @@ Top matches:
 260.3 [TCP only] 🇳🇱 The Netherlands, Eygelshoven — pbk=mEo4kHPpRns7efJfVW1G-gDEsPag(+74.4), sid=6562cf617728186e(+18.6), uuid=3a7849e7-8ef6-492f-860d-54dd(+66.6), fam=soshelper.space(+48.0)
 258.8 [TCP only] 🇩🇪 Germany, Frankfurt am Main — pbk=P5RCcSo4SB1D5z7BnpIt9OUyjG65(+60.0), sid=0913aec861b849e9(+15.0), uuid=7af8ad56-33ce-4f3d-ad15-ef32(+61.2), host=31.56.18.191(+40.0)
 250.8 [TCP only] 🇳🇱 The Netherlands, Halfweg — pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcO(+60.0), sid=c1064ddb(+15.0), uuid=2232d904-8e6a-4202-8240-6efd(+77.4), fam=betust.net(+45.9)
-250.7 [Xray] 🇩🇪 Germany, Frankfurt am Main — pbk=_3mkK8SY6YVqws73SUVPKL77tzxD(+60.0), sid=d05a120d3506d2cc(+15.0), uuid=a71d6c6d-c95e-4ec1-a892-22e2(+45.0), host=178.248.236.229(+40.0)
-250.7 [Xray] 🇩🇪 Germany, Frankfurt am Main — pbk=_3mkK8SY6YVqws73SUVPKL77tzxD(+60.0), sid=d05a120d3506d2cc(+15.0), uuid=a71d6c6d-c95e-4ec1-a892-22e2(+45.0), host=178.248.236.229(+40.0)
 250.7 [Xray,sing-box] 🇯🇵 Japan, Tokyo — pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zq(+60.0), sid=bd6f67b6b2152b45(+15.0), uuid=7072eeba-94fd-4fb3-92f2-a450(+45.0), host=31.76.91.98(+40.0)
 250.7 [Xray,sing-box] 🇯🇵 Japan, Tokyo — pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zq(+60.0), sid=bd6f67b6b2152b45(+15.0), uuid=7072eeba-94fd-4fb3-92f2-a450(+45.0), host=31.76.91.98(+40.0)
-249.4 [TCP only] 🇸🇮 Slovenia, Maribor — pbk=mGTe1s-luknrPURs4KI4fjdCXZAq(+60.0), sid=e204defc87a8949e(+15.0), uuid=a60da2ca-0abf-49f8-9dcb-1569(+50.4), host=92.42.201.155(+40.0)
+250.7 [Xray] 🇩🇪 Germany, Frankfurt am Main — pbk=_3mkK8SY6YVqws73SUVPKL77tzxD(+60.0), sid=d05a120d3506d2cc(+15.0), uuid=a71d6c6d-c95e-4ec1-a892-22e2(+45.0), host=178.248.236.229(+40.0)
+250.7 [Xray] 🇩🇪 Germany, Frankfurt am Main — pbk=_3mkK8SY6YVqws73SUVPKL77tzxD(+60.0), sid=d05a120d3506d2cc(+15.0), uuid=a71d6c6d-c95e-4ec1-a892-22e2(+45.0), host=178.248.236.229(+40.0)
 249.4 [TCP only] 🇸🇮 Slovenia, Maribor — pbk=mGTe1s-luknrPURs4KI4fjdCXZAq(+60.0), sid=e204defc87a8949e(+15.0), uuid=a60da2ca-0abf-49f8-9dcb-1569(+50.4), host=92.42.201.155(+40.0)
 249.4 [TCP only] 🇸🇮 Slovenia, Maribor — pbk=fmZQYGYXw4xYtiuMFvH4Dgse1DBo(+60.0), sid=e013fa99a81badcc(+15.0), uuid=a60da2ca-0abf-49f8-9dcb-1569(+50.4), host=92.42.201.160(+40.0)
+249.4 [TCP only] 🇸🇮 Slovenia, Maribor — pbk=mGTe1s-luknrPURs4KI4fjdCXZAq(+60.0), sid=e204defc87a8949e(+15.0), uuid=a60da2ca-0abf-49f8-9dcb-1569(+50.4), host=92.42.201.155(+40.0)
 248.3 [TCP only] 🇬🇧 United Kingdom, London — pbk=_Cb2FzFDVi9blwCb_5V0NZue6wt-(+96.0), sid=55328e423218ee9b(+24.0), uuid=62995b2a-8f82-41f8-ac80-dfdf(+61.9), fam=h1clayd.click(+3.5)
 248.1 [TCP only] 🇬🇧 United Kingdom, London — pbk=_Cb2FzFDVi9blwCb_5V0NZue6wt-(+96.0), sid=55328e423218ee9b(+24.0), uuid=62995b2a-8f82-41f8-ac80-dfdf(+61.9), fam=h1clayd.click(+3.5)
 242.4 [TCP only] 🇷🇺 Russia, Moscow — pbk=2BnTTOS3HvvIbNDEHPrhwnpPBc1H(+60.0), sid=c0a60e2240745383(+15.0), uuid=9df9ee1a-0671-4c6c-93c7-6559(+44.8), host=178.236.240.66(+40.0)
