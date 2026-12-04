@@ -1,19 +1,19 @@
 {
-  "pool_lines": 138535,
-  "working_lines": 452,
+  "pool_lines": 122009,
+  "working_lines": 471,
   "working_profile_counts": {
-    "servers": 385,
-    "vless": 314,
-    "vless_reality": 267,
-    "vless_tls": 47,
-    "vmess": 71,
-    "working_hosts_resolved": 87,
-    "working_hosts_dns_total": 97
+    "servers": 401,
+    "vless": 328,
+    "vless_reality": 280,
+    "vless_tls": 48,
+    "vmess": 73,
+    "working_hosts_resolved": 91,
+    "working_hosts_dns_total": 102
   },
   "profile_pbk": [
     [
       "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-      21
+      22
     ],
     [
       "NaCZ-sS4poEbFwKmD7ePAVyc5OhHxsD9nkAStjXkoWs",
@@ -44,6 +44,10 @@
       6
     ],
     [
+      "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+      5
+    ],
+    [
       "oAX7soFKfN3xURgCD26trmjeF-e-eEjW3pBVXuuvW0k",
       5
     ],
@@ -54,10 +58,6 @@
     [
       "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
       4
-    ],
-    [
-      "7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30",
-      4
     ]
   ],
   "profile_families": [
@@ -67,7 +67,11 @@
     ],
     [
       "betust.net",
-      18
+      20
+    ],
+    [
+      "pythonmakemigreat.wiki",
+      16
     ],
     [
       "windowsmsidownloads.com",
@@ -78,16 +82,12 @@
       15
     ],
     [
-      "pythonmakemigreat.wiki",
-      15
+      "golangwikito.cfd",
+      12
     ],
     [
       "bachidze.com",
       12
-    ],
-    [
-      "golangwikito.cfd",
-      11
     ],
     [
       "fox-lisa.ru",
@@ -172,26 +172,26 @@
       6
     ],
     [
+      "mother-earth.fyi",
+      5
+    ],
+    [
+      "www.apple.com",
+      5
+    ],
+    [
       "assets.study.golangwikito.cfd",
-      5
-    ],
-    [
-      "mbr.rkn-pediki.site",
-      5
-    ],
-    [
-      "prime.jarbook.net",
       5
     ]
   ],
   "profile_ports": [
     [
       443,
-      232
+      241
     ],
     [
       8443,
-      23
+      26
     ],
     [
       61374,
@@ -229,85 +229,80 @@
   "profile_transports": [
     [
       "tcp",
-      200
+      209
     ],
     [
       "xhttp",
-      66
+      69
     ],
     [
       "grpc",
-      26
+      28
     ],
     [
       "ws",
       22
     ]
   ],
-  "working_valid": 385,
-  "pool_unsupported": 27485,
-  "pool_exactly_in_working": 110,
-  "pool_unique_candidates": 73682,
-  "matched_before_dns": 4285,
-  "dns_hosts_queued": 360,
-  "dns_failed_or_over_limit": 74,
-  "dns_ok": 4211,
-  "similar_after_dns": 4211,
-  "tcp_batch": 4211,
+  "working_valid": 401,
+  "pool_unsupported": 29010,
+  "pool_exactly_in_working": 163,
+  "pool_unique_candidates": 57914,
+  "matched_before_dns": 4589,
+  "dns_hosts_queued": 396,
+  "dns_failed_or_over_limit": 92,
+  "dns_ok": 4497,
+  "similar_after_dns": 4497,
+  "tcp_batch": 4497,
   "skipped_after_tcp_limit": 0,
-  "tcp_recovered_on_retry": 23,
-  "tcp_ok": 3079,
-  "tcp_failed": 1132,
+  "tcp_recovered_on_retry": 15,
+  "tcp_ok": 3517,
+  "tcp_failed": 980,
   "xray_available": true,
   "singbox_available": true,
-  "xray_skipped_unsupported_transport": 56,
-  "xray_ok": 388,
-  "singbox_skipped_unsupported_transport": 394,
-  "singbox_ok": 308,
+  "xray_skipped_unsupported_transport": 73,
+  "xray_ok": 402,
+  "singbox_skipped_unsupported_transport": 464,
+  "singbox_ok": 338,
   "speed_probe_limit_per_core": 300,
-  "dropped_per_ip": 1150,
-  "dropped_per_family": 966,
-  "dropped_per_pbk": 115,
-  "north_america_dropped_by_25pct_cap": 240,
-  "verified": 39,
-  "xray_verified": 35,
-  "singbox_verified": 33,
-  "verified_by_both": 29,
+  "dropped_per_ip": 1552,
+  "dropped_per_family": 933,
+  "dropped_per_pbk": 113,
+  "north_america_dropped_by_25pct_cap": 233,
+  "verified": 56,
+  "xray_verified": 48,
+  "singbox_verified": 45,
+  "verified_by_both": 37,
   "final_country_distribution": {
     "AE": 1,
-    "AL": 1,
     "AM": 1,
-    "AT": 7,
-    "AZ": 2,
+    "AT": 10,
     "BG": 2,
     "BZ": 1,
-    "CH": 2,
-    "DE": 98,
+    "CH": 4,
+    "DE": 105,
     "EE": 9,
-    "ES": 2,
-    "FI": 9,
-    "FR": 19,
-    "GB": 11,
+    "ES": 3,
+    "FI": 13,
+    "FR": 18,
+    "GB": 17,
     "GR": 1,
-    "HK": 4,
-    "ID": 2,
+    "HK": 2,
     "IR": 2,
     "IT": 2,
-    "JP": 12,
-    "KR": 1,
-    "LT": 3,
+    "JP": 10,
+    "LT": 6,
     "LV": 5,
     "NE": 2,
-    "NL": 77,
-    "PL": 12,
-    "RO": 3,
-    "RS": 15,
-    "RU": 117,
-    "SE": 8,
-    "SG": 7,
+    "NL": 81,
+    "PL": 10,
+    "RO": 4,
+    "RS": 16,
+    "RU": 104,
+    "SE": 7,
+    "SG": 3,
     "SI": 7,
-    "SK": 2,
-    "TR": 3
+    "TR": 4
   },
   "final_us_ca_share": 0.0,
   "final_us_ca_plus_unknown_share": 0.0,
