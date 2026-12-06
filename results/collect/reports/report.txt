@@ -1,53 +1,53 @@
 COLLECT REPORT
 
-Result servers: 73
+Result servers: 59
 TCP-only candidates: 600
 RU IP with no TCP from runner: 300
-Pool links: 118768
+Pool links: 117558
 
 Statistics:
 candidate_north_america_dropped_by_25pct_cap: 0
 candidates_ru_ip_notcp: 300
 candidates_tcp_only: 600
-dns_failed_or_non_global: 59
-dns_ok: 3285
-final: 73
-final_country_distribution: {'BY': 6, 'CZ': 2, 'DE': 21, 'FI': 10, 'FR': 5, 'GB': 2, 'IN': 1, 'JP': 1, 'KZ': 1, 'LV': 2, 'NG': 1, 'NL': 17, 'RU': 2, 'SG': 2}
+dns_failed_or_non_global: 54
+dns_ok: 3110
+final: 59
+final_country_distribution: {'BY': 5, 'CZ': 2, 'DE': 17, 'FI': 6, 'FR': 4, 'GB': 2, 'JP': 2, 'KZ': 1, 'LV': 2, 'NL': 14, 'RU': 2, 'SG': 2}
 final_us_ca_plus_unknown_share: 0.0
 final_us_ca_share: 0.0
-github_code_files_seen: 1328
-github_code_search_errors: 2
-github_code_search_requests: 16
+github_code_files_seen: 428
+github_code_search_errors: 6
+github_code_search_requests: 11
 github_repos_discovered: 120
 github_repos_seen: 200
 github_tree_errors: 1
 links_from_files: 250000
-links_rejected_or_non_whitelist: 113356
+links_rejected_or_non_whitelist: 112458
 links_total_before_dedup: 250000
 north_america_dropped_by_25pct_cap: 0
 north_america_quota_includes_unknown_geo: True
-pool_links: 118768
-pool_links_saved: 118768
-result_country_distribution: {'DE': 21, 'FI': 10, 'NL': 17, 'FR': 5, 'JP': 1, 'RU': 2, 'SG': 2, 'LV': 2, 'GB': 2, 'BY': 6, 'NG': 1, 'IN': 1, 'CZ': 2, 'KZ': 1}
+pool_links: 117558
+pool_links_saved: 117558
+result_country_distribution: {'DE': 17, 'FI': 6, 'FR': 4, 'NL': 14, 'SG': 2, 'LV': 2, 'JP': 2, 'GB': 2, 'BY': 5, 'KZ': 1, 'CZ': 2, 'RU': 2}
 singbox_available: True
-singbox_ok: 336
-singbox_skipped_unsupported_transport: 129
-singbox_verified_in_final: 62
-source_files_downloaded: 2274
-source_urls_to_download: 4767
+singbox_ok: 279
+singbox_skipped_unsupported_transport: 124
+singbox_verified_in_final: 49
+source_files_downloaded: 2809
+source_urls_to_download: 4441
 speed_probe_limit_per_core: 300
-tcp_no_answer_from_runner: 1582
-tcp_ok: 1703
-tcp_recovered_on_retry: 28
+tcp_no_answer_from_runner: 1517
+tcp_ok: 1593
+tcp_recovered_on_retry: 9
 telegram_channels: 0
-tier_distribution: {'3': 1352, '1': 1887, '2': 105}
-transport_distribution: {'tcp': 2713, 'grpc': 406, 'xhttp': 193, 'tcp#3🔥@oneclickvpnkeys': 1, 'tcp#3🔥@oneclickvpnkeysvless://607801ac-dbdd-4938-a167-129015d9978e@91.192.81.214:443?encryption=none': 1, 'tcp#🎡85@oneclickvpnkeys': 1, 'http': 28, 'grpc#2🎗️@oneclickvpnkeys': 1}
-unique_reality_whitelist_candidates: 3344
-unique_source_urls: 4767
+tier_distribution: {'3': 1262, '1': 1800, '2': 102}
+transport_distribution: {'tcp': 2552, 'grpc': 397, 'xhttp': 192, 'tcp#3🔥@oneclickvpnkeys': 1, 'tcp#3🔥@oneclickvpnkeysvless://607801ac-dbdd-4938-a167-129015d9978e@91.192.81.214:443?encryption=none': 1, 'tcp#🎡85@oneclickvpnkeys': 1, 'http': 20}
+unique_reality_whitelist_candidates: 3164
+unique_source_urls: 4441
 unknown_geo_in_final: 0
-verified_by_both_in_final: 60
-verified_dropped_per_ip: 294
+verified_by_both_in_final: 47
+verified_dropped_per_ip: 255
 xray_available: True
-xray_ok: 355
-xray_skipped_unsupported_transport: 16
-xray_verified_in_final: 71
+xray_ok: 302
+xray_skipped_unsupported_transport: 8
+xray_verified_in_final: 57
